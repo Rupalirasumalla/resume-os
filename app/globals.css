@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* ===================================
+   RESUME OS — DESIGN SYSTEM
+=================================== */
+
+:root {
+  --cream: #F5EFE4;
+  --mocha: #6F4E37;
+  --burgundy: #481923;
+  --lavender: #E6E0F0;
+  --silver: #E5E4E2;
+  --espresso: #29211D;
+
+  --background: var(--cream);
+  --foreground: var(--espresso);
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-mocha: var(--mocha);
+  --color-burgundy: var(--burgundy);
+  --color-lavender: var(--lavender);
+  --color-silver: var(--silver);
+  --color-espresso: var(--espresso);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--espresso);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--burgundy);
+  color: var(--cream);
+}
+
+button {
+  cursor: pointer;
+}
